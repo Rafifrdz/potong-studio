@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Potong Studio</title>
+    <link rel="stylesheet" href="/caption.css" />
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="studio.css" />
+    <script src="/icons.js"></script>
+    <script type="module" src="studio.js"></script>
+  </head>
+  <body>
+    <header>
+      <strong>potong</strong
+      ><button id="projects" title="Proyek lokal">
+        <i data-lucide="folder-open"></i><span id="title">Proyek baru</span
+        ><i data-lucide="chevron-down"></i>
+      </button>
+      <div class="space"></div>
+      <small id="status">Lokal</small
+      ><button id="theme" title="Ganti tema"><i data-lucide="sun"></i></button
+      ><button id="upload" title="Upload">
+        <i data-lucide="plus"></i>Upload</button
+      ><button class="primary" id="export" title="Export">
+        <i data-lucide="arrow-up-from-line"></i>Export
+      </button>
+    </header>
+    <main>
+      <nav id="tools"></nav>
+      <aside>
+        <h2 id="heading"></h2>
+        <div id="panel"></div>
+      </aside>
+      <section>
+        <div class="top"><span>Preview</span><small>9:16</small></div>
+        <div id="stage">
+          <div id="drop">
+            <i data-lucide="file-video"></i>
+            <h1>Tarik video ke sini</h1>
+            <p>MP4 atau MOV · Maks. 1 GB / 20 menit</p>
+            <button id="choose" class="primary">Pilih video</button>
+          </div>
+          <div id="frame" hidden>
+            <video playsinline id="player"></video>
+            <div id="shade"></div>
+            <div id="overlays"></div>
+            <b id="subtitle"></b>
+          </div>
+          <div id="busy" hidden>
+            <i data-lucide="loader-circle"></i><span></span>
+          </div>
+        </div>
+        <div class="controls">
+          <small id="timer">00:00 / 00:00</small
+          ><button id="prev" title="Sebelumnya">
+            <i data-lucide="skip-back"></i></button
+          ><button id="play" title="Putar / jeda (Spasi)">
+            <i data-lucide="play"></i></button
+          ><button id="next" title="Selanjutnya">
+            <i data-lucide="skip-forward"></i></button
+          ><button id="full" title="Layar penuh">
+            <i data-lucide="maximize"></i>
+          </button>
+        </div>
+      </section>
+      <aside id="right">
+        <div id="motion" hidden></div>
+        <h2>Gaya edit</h2>
+        <div id="styles"></div>
+        <div id="inspector"></div>
+      </aside>
+    </main>
+    <footer>
+      <div class="toolbar">
+        <button id="undo" title="undo"><i data-lucide="undo-2"></i></button
+        ><button id="redo" title="redo"><i data-lucide="redo-2"></i></button
+        ><em></em
+        ><button id="split" title="Split">
+          <i data-lucide="scissors"></i>Split</button
+        ><button id="delete" title="delete">
+          <i data-lucide="trash-2"></i>
+        </button>
+        <button id="magnet"><i data-lucide="magnet"></i></button>
+        <button id="keyframe" title="Keyframe posisi dan ukuran">
+          <i data-lucide="diamond-plus"></i>Keyframe
+        </button>
+        <button id="broll" title="Cari B-roll dari transkrip">
+          <i data-lucide="film"></i>B-roll AI
+        </button>
+        <button id="smart"><i data-lucide="wand-sparkles"></i>Smart Cut</button
+        ><button id="addlayer"><i data-lucide="layers"></i>Elemen</button>
+        <div class="space"></div>
+        <small id="keys">Spasi · Putar &nbsp; S · Split</small
+        ><button id="minus" title="minus"><i data-lucide="zoom-out"></i></button
+        ><input
+          type="range"
+          id="zoom"
+          min="1"
+          max="32"
+          value="1"
+          step=".25"
+        /><button id="plus" title="plus"><i data-lucide="zoom-in"></i></button>
+      </div>
+      <div class="tracks">
+        <div class="labels">
+          <span><i data-lucide="layers"></i>Elemen</span
+          ><span><i data-lucide="captions"></i>Caption</span
+          ><span><i data-lucide="film"></i>Video</span
+          ><span><i data-lucide="audio-lines"></i>Audio</span>
+        </div>
+        <div id="scroll"><div id="timeline"></div></div>
+      </div>
+    </footer>
+    <dialog id="modal">
+      <form method="dialog">
+        <button><i data-lucide="x"></i></button>
+      </form>
+      <h2 id="modalTitle"></h2>
+      <div id="content"></div>
+    </dialog>
+    <input type="file" accept="video/*" id="file" hidden />
+    <div id="toast" hidden></div>
+  </body>
+</html>

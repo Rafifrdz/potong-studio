@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Potong mengubah rekaman talking head menjadi klip vertikal dengan caption berkarakter."
+    />
+    <title>Potong · Editor klip & caption</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/caption.css" />
+    <link rel="stylesheet" href="/landing.css" />
+    <script type="module" src="/landing.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="shell">
+        <a href="/" class="brand">potong.</a>
+        <nav aria-label="Navigasi">
+          <a href="#gaya">Gaya caption</a><a href="#alur">Cara kerja</a>
+        </nav>
+        <a href="/studio" class="button ghost"
+          >Buka editor <span aria-hidden="true">↗</span></a
+        >
+      </div>
+    </header>
+    <main class="shell">
+      <section class="hero">
+        <div class="hero-copy">
+          <h1>Klip pendek.<em>Caption berkarakter.</em></h1>
+          <p>
+            Temukan hook dari rekamanmu, rapikan klip di timeline, dan beri
+            penekanan pada kata yang paling penting.
+          </p>
+          <a class="button" href="/studio"
+            >Mulai edit <span aria-hidden="true">↗</span></a
+          >
+        </div>
+        <figure class="hero-demo">
+          <div class="phone">
+            <img
+              src="/creator-demo.webp"
+              width="540"
+              height="960"
+              alt="Ilustrasi kreator berbicara di depan mikrofon"
+            />
+            <div class="demo-caption" aria-live="polite"></div>
+          </div>
+          <div
+            class="demo-switch"
+            role="group"
+            aria-label="Pilih contoh caption"
+          ></div>
+          <figcaption>
+            Contoh caption · Klik gaya untuk melihat perubahan
+          </figcaption>
+        </figure>
+      </section>
+      <section class="styles" id="gaya">
+        <div class="section-head">
+          <h2>Ucapannya sama.<br />Rasanya beda.</h2>
+          <p>
+            Pilih glow kaligrafi, headline tebal, atau tipografi editorial.
+            Potong membaca timing ucapan untuk menonjolkan kata kunci.
+          </p>
+        </div>
+        <div class="style-tray"></div>
+      </section>
+      <section class="flow" id="alur">
+        <div>
+          <h2>Dari rekaman ke klip.</h2>
+          <a href="/studio" class="button"
+            >Buka editor <span aria-hidden="true">↗</span></a
+          >
+        </div>
+        <ol>
+          <li>Unggah video talking head.</li>
+          <li>Pilih hook dan gaya caption, lalu rapikan di timeline.</li>
+          <li>Ekspor MP4 vertikal 1080 × 1920.</li>
+        </ol>
+      </section>
+    </main>
+    <footer>
+      <div class="shell">
+        <a href="/" class="brand">potong.</a
+        ><span>Editor klip untuk kreator.</span>
+      </div>
+    </footer>
+  </body>
+</html>

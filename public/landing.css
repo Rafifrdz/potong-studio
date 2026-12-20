@@ -1,0 +1,353 @@
+@font-face {
+  font-family: Manrope;
+  src: url(/font);
+  font-weight: 200 800;
+  font-display: swap;
+}
+:root {
+  color-scheme: dark;
+  --ink: #f7f3eb;
+  --muted: #b7afa1;
+  --bg: #151311;
+  --gold: #ffce93;
+  --line: #42382f;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font:
+    500 15px Manrope,
+    Arial,
+    sans-serif;
+}
+a {
+  color: inherit;
+}
+.shell {
+  max-width: 1272px;
+  width: calc(100% - 112px);
+  margin: auto;
+}
+header .shell {
+  height: 80px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  border-bottom: 1px solid var(--line);
+}
+.brand {
+  text-decoration: none;
+  font-weight: 800;
+  letter-spacing: -0.095em;
+  font-size: 31px;
+}
+header nav {
+  display: flex;
+  gap: 26px;
+  margin-left: auto;
+}
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 13px;
+}
+nav a:hover {
+  color: var(--ink);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  font-weight: 800;
+  min-height: 46px;
+  padding: 0 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  background: #f2e9da;
+  color: #251a12;
+}
+.button:hover {
+  background: #ffe3bc;
+}
+.button.ghost {
+  background: none;
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+.button.ghost:hover {
+  background: #2a211a;
+}
+.hero {
+  min-height: 650px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(350px, 1fr);
+  align-items: center;
+  gap: 60px;
+  padding-block: 48px 62px;
+}
+h1,
+h2,
+p,
+figure {
+  margin: 0;
+}
+h1 {
+  font-size: clamp(57px, 6.6vw, 101px);
+  letter-spacing: -0.09em;
+  line-height: 0.98;
+  font-weight: 800;
+}
+h1 em {
+  font:
+    400 1.08em/0.9 "Great Vibes",
+    cursive;
+  color: var(--gold);
+  letter-spacing: -0.035em;
+  display: block;
+  margin-top: 17px;
+  padding-inline: 3px;
+}
+.hero-copy p {
+  max-width: 475px;
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.65;
+  margin: 29px 0;
+}
+.hero-copy .button {
+  min-height: 52px;
+  padding: 0 22px;
+}
+.hero-demo {
+  display: grid;
+  grid-template-columns: minmax(220px, 320px) 53px;
+  justify-content: center;
+  gap: 13px;
+}
+.phone {
+  aspect-ratio: 9/16;
+  overflow: hidden;
+  position: relative;
+  border-radius: 10px;
+  border: 1px solid #77604a;
+  background: #28211b;
+  isolation: isolate;
+  container-type: inline-size;
+}
+.phone img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.phone:after {
+  content: "";
+  position: absolute;
+  inset: 48% 0 0;
+  background: linear-gradient(transparent, #080603dc);
+  pointer-events: none;
+}
+.demo-caption {
+  position: absolute;
+  z-index: 1;
+  top: 73%;
+  left: 6%;
+  right: 6%;
+  text-align: center;
+  font-size: 9.6cqw;
+  font-weight: 700;
+  line-height: 1.22;
+  text-wrap: balance;
+  color: white;
+  text-shadow: 0 2px 5px #000;
+}
+.demo-caption .word-focus {
+  display: inline;
+  white-space: nowrap;
+}
+.demo-switch {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-self: end;
+  padding-bottom: 12px;
+}
+.demo-switch button {
+  border: 1px solid var(--line);
+  background: #211c17;
+  color: var(--ink);
+  font: 600 7px Manrope;
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  padding: 6px 1px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.demo-switch button b {
+  font:
+    28px/0.95 "Great Vibes",
+    cursive;
+}
+.demo-switch button[aria-pressed="true"] {
+  border-color: #d0a776;
+  background: #342819;
+}
+.hero-demo figcaption {
+  grid-column: 1;
+  font-size: 12px;
+  color: var(--muted);
+}
+.styles {
+  padding: 66px 0 72px;
+  border-top: 1px solid var(--line);
+}
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 25px;
+  margin-bottom: 24px;
+}
+h2 {
+  font-size: clamp(32px, 4vw, 53px);
+  line-height: 1;
+  letter-spacing: -0.065em;
+}
+.section-head p,
+.flow p {
+  max-width: 400px;
+  color: var(--muted);
+  line-height: 1.65;
+}
+.style-tray {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.style-card {
+  background: radial-gradient(ellipse at 80% 90%, #34271d, #211c17 66%);
+  min-height: 145px;
+  display: grid;
+  align-content: space-between;
+  text-align: left;
+  padding: 16px;
+  color: var(--muted);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+.style-card .type {
+  color: #fff;
+  text-align: center;
+  font-size: clamp(15px, 2.5vw, 27px);
+  font-weight: 700;
+  padding: 17px 0;
+}
+.flow {
+  padding: 58px 0;
+  border-top: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 36px;
+}
+.flow h2 {
+  margin: 0 0 20px;
+}
+.flow ol {
+  margin: 0;
+  padding-left: 26px;
+  display: grid;
+  gap: 13px;
+}
+.flow li {
+  padding: 0 0 13px 8px;
+  border-bottom: 1px solid var(--line);
+}
+footer {
+  padding: 25px 0 35px;
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+}
+footer .shell {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+@media (max-width: 970px) {
+  .shell {
+    width: calc(100% - 64px);
+  }
+  .hero {
+    gap: 26px;
+    min-height: 0;
+    grid-template-columns: minmax(0, 1fr) minmax(270px, 1fr);
+  }
+}
+@media (max-width: 690px) {
+  .shell {
+    width: calc(100% - 34px);
+  }
+  header .shell {
+    height: 62px;
+    gap: 12px;
+  }
+  header nav {
+    display: none;
+  }
+  header .button {
+    margin-left: auto;
+    min-height: 40px;
+  }
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 40px 0;
+  }
+  .hero-copy p {
+    font-size: 15px;
+    margin: 22px 0;
+  }
+  .hero-demo {
+    grid-template-columns: minmax(0, 245px) 48px;
+  }
+  .styles {
+    padding: 42px 0;
+  }
+  .section-head,
+  .flow {
+    display: block;
+  }
+  .section-head p,
+  .flow ol {
+    margin-top: 15px;
+  }
+  .style-tray {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .style-card {
+    min-height: 101px;
+    padding: 10px;
+  }
+  .style-card .type {
+    padding: 9px 0;
+  }
+  .flow {
+    padding: 39px 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
